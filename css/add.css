@@ -1,0 +1,122 @@
+*{
+    font-family: serif;
+}
+body {
+    margin: 0;
+    padding: 0;
+    background-repeat: no-repeat;
+    background-image: url("../image/image3.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 140vh; 
+}
+
+
+
+/* Style the main container */
+.form {
+    width: 400px;
+    height: 600px;
+    margin: 130px ;
+    margin-left: 450px;
+    background: transparent;
+    padding: 20px;
+    border-radius: 50px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(20px);
+    border: 2px solid rgba(225, 225, 225, 0.2);
+    color: whitesmoke;
+    margin-top: 90px;
+    box-shadow: 1px 1px 20px 4px black;
+}
+
+/* Style the form logo container */
+.logo1 {
+    text-align: center;
+}
+
+/* Style the input fields */
+.name-wel {
+    margin-bottom: 15px;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="date"]{
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    border-radius: 20px;
+    background-color: whi;
+    font-size: large;
+}
+
+/* Style the submit button */
+.sub1 {
+    text-align: center;
+}
+
+input[type="submit"] {
+    background-color: whitesmoke;
+    color: rgb(16, 16, 16);
+    padding: 10px 15px;
+    border: none;
+    cursor: pointer;
+    width: 150px;
+    border-radius: 20px;
+    font-size: 25px;
+}
+
+input[type="submit"]:hover {
+    background-color:  rgb(26, 144, 240);
+}
+
+.nav {   
+    margin-left: 1170px;
+   
+   
+}
+
+
+.nav ul {
+    list-style: none;
+    margin: 0;
+    padding-top: 20px;
+}
+
+
+.nav li {
+    display: inline-block;
+    text-align: center;
+    border: 1px black; 
+    padding: 10px;
+    background-color: whitesmoke;
+    border-radius:10px ;
+    position: absolute;
+      top: 50px;
+      left: 50%; 
+      width: 50px;  
+}
+
+/* Style the navigation links */
+.nav a {
+    text-decoration: none;
+    color: rgb(15, 14, 14);
+    font-weight: bold;
+    font-size: 16px;
+    margin-top: 20px;
+    
+}
+
+/* Hover effect on the navigation links */
+.nav a:hover {
+    color: rgb(26, 144, 240);
+}
+
+.text{
+    font-size: 20px;
+    font-family: serif;
+    text-align: center;
+
+ }  

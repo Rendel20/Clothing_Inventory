@@ -1,0 +1,200 @@
+* {
+    font-family: serif;
+    box-sizing: border-box; /* Include padding and border in the element's total width and height */
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-repeat: no-repeat;
+    background-image: url("../image/image3.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+}
+
+.container {
+    margin-top: 50px;
+}
+
+.text h2 {
+    text-align: center; /* Center the heading */
+    font-size: 40px;
+    color: whitesmoke;
+}
+
+.btn {
+    text-align: center; /* Center the button */
+    margin-top: 20px; /* Add space between heading and button */
+    margin-left: 50px;
+}
+
+.btn button {
+    background-color: rgb(86, 80, 80); /* Green */
+    border: none;
+    color: rgb(70, 68, 68);
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn button:hover {
+    background-color: gray; /* Darker green on hover */
+}
+
+.prodTable {
+    width: 90%;
+    margin: 20px auto; /* Center the table horizontally */
+    max-height: 400px; /* Set maximum height */
+    overflow-y: auto; /* Enable vertical scrolling */
+
+}
+
+.prodTable table {
+    border-collapse: collapse;
+    width: 100%;
+    background-color: transparent; /* Light gray */
+    backdrop-filter: blur(20px);
+    color: whitesmoke;
+
+    
+}
+
+.prodTable th, .prodTable td {
+    border: 1.5px solid black;
+    padding: 8px;
+    text-align: left;
+}
+
+.prodTable th {
+    padding-top: 12px;
+    padding-bottom: 12px;
+    text-align: left;
+    background-color: transparent;
+    color: white;
+}
+
+.prodTable tr:nth-child(even) {
+    background-color: transparent; /* Light gray for even rows */
+    color: whitesmoke;
+    
+}
+
+.prodTable tr:hover {
+    background-color: gray; /* Darker gray on hover */
+}
+
+/* Delete and Edit button styles */
+.delete-button, .edit-button {
+    display: inline-block;
+    width: 30px;
+    height: 30px;
+    text-align: center;
+    text-decoration: none;
+    color: white;
+    border-radius: 50%;
+    padding: 5px;
+    margin-right: 5px; /* Add some space between buttons */
+    cursor: pointer;
+}
+
+.delete-button {
+    background-color: #c48d5a; /* Red */
+}
+
+.edit-button {
+    background-color: #595047; /* Blue */
+}
+
+.search {
+    position: absolute;
+    top: 138px; /* Adjust as needed */
+    right: 80px; /* Adjust as needed */
+    color: whitesmoke;
+}
+
+.search form {
+    display: flex;
+    align-items: center;
+}
+
+.search input[type="text"] {
+    padding: 8px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+
+.search button {
+    padding: 8px 12px;
+    background-color: #63594f;
+    color: whitesmoke;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.search button:hover {
+    background-color: #4CAF50;
+}
+
+
+.reset-btn{
+    padding: 8px 12px;
+    background-color: #c00c0c;
+    color: whitesmoke;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+
+}
+
+
+.prodTable {
+    position: relative;
+    width: 90%;
+    margin: 20px auto; /* Center the table horizontally */
+    max-height: 400px; /* Set maximum height */
+    overflow-y: auto; /* Enable vertical scrolling */
+}
+
+.prodTable table {
+    border-collapse: collapse;
+    width: 100%;
+
+    backdrop-filter: blur(100px);
+    color: whitesmoke;
+}
+
+.prodTable th, .prodTable td {
+    border: 1.5px solid black;
+    padding: 8px;
+    text-align: left;
+}
+
+.prodTable th {
+    position: sticky;
+    top: 0;
+    z-index: 1; /* Ensure labels appear above other content */
+    padding-top: 12px;
+    padding-bottom: 12px;
+    text-align: left;
+    background-color: rgb(87, 77, 69);
+    color: white;
+}
+
+ 
+.white-btn button a {
+    color: white;
+}
+
+
+
+
+
+
+
+
